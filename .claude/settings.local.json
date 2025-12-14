@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m venv:*)",
+      "Bash(.\\venv\\Scripts\\python.exe -m pip:*)",
+      "Bash(venv/Scripts/python.exe -m pip install:*)",
+      "Bash(venv/Scripts/python.exe:*)",
+      "Bash(set PORT=8080)",
+      "Bash(venvScriptspython.exe vapi_callback_server.py)",
+      "Bash(timeout /t 2 /nobreak)",
+      "Bash(PORT=8080 venv/Scripts/python.exe:*)",
+      "Bash(curl:*)",
+      "Bash(git init:*)",
+      "Bash(git add:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
